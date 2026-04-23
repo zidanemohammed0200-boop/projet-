@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>منصة القصص</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🌸 منصة القصص</h1>
+
+<div id="authDiv">
+  <input id="email" placeholder="email">
+  <input id="password" type="password" placeholder="password">
+  <button onclick="register()">تسجيل</button>
+  <button onclick="login()">دخول</button>
+</div>
+
+<div id="dashboard" style="display:none;">
+  <button onclick="logout()">خروج</button>
+
+  <h3>إضافة قصة</h3>
+  <input id="title" placeholder="عنوان">
+  <textarea id="content"></textarea>
+  <button onclick="addStory()">نشر</button>
+
+  <h3>القصص</h3>
+  <div id="stories"></div>
+</div>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
